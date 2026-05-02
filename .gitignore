@@ -1,0 +1,22 @@
+# ============================================================
+# .gitignore — jose-practica-4
+# ============================================================
+
+# Logs generados
+logs/*.log
+
+# Capturas de red
+reports/*.pcap
+
+# Archivos temporales
+*.tmp
+*.bak
+*~
+
+# Credenciales (nunca subir)
+*.env
+secrets.sh
+
+# OS
+.DS_Store
+Thumbs.db
